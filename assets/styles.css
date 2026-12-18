@@ -388,3 +388,5 @@ strong { font-weight: 650; }
 /* Inner page headers: title on top, intro underneath */
 .page-hero > .wrap { grid-template-columns: 1fr; gap: 1.25rem; padding-block: clamp(3rem, 7vw, 5rem) clamp(2.5rem, 5vw, 3.5rem); }
 .page-hero .sec-body { max-width: 52rem; }
+.post-empty { max-width: 44rem; }
+.post-empty p { margin: 0; color: var(--ink-soft); }
